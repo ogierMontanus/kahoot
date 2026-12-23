@@ -5,7 +5,8 @@
   const EMNER = window.EMNER || [];
   const $ = (id) => document.getElementById(id);
 
-  let valgtEmne = EMNER[0];
+  const valgte = new Set(EMNER.slice(0, 1));
+  let oensketAntal = 10;
   let spil = null;   // den igangværende quiz
   let ur = null;     // interval til nedtællingen
 
@@ -36,28 +37,60 @@
     $("emner").replaceChildren(...EMNER.map((emne) => {
       const knap = element("button", undefined, "emne");
       knap.type = "button";
-      knap.setAttribute("role", "radio");
-      knap.setAttribute("aria-checked", String(emne === valgtEmne));
+      knap.setAttribute("role", "checkbox");
+      knap.setAttribute("aria-checked", String(valgte.has(emne)));
       knap.append(
         element("strong", emne.titel),
         element("span", `${emne.beskrivelse} · ${emne.spoergsmaal.length} spørgsmål`)
       );
-      knap.addEventListener("click", () => { valgtEmne = emne; tegnEmner(); });
+      knap.addEventListener("click", () => {
+        if (!valgte.delete(emne)) valgte.add(emne);
+        opdaterValg();
+        knap.setAttribute("aria-checked", String(valgte.has(emne)));
+      });
       return knap;
     }));
+    opdaterValg();
+  }
+
+  function opdaterValg() {
+    $("alle-emner").textContent = valgte.size === EMNER.length ? "Fravælg alle" : "Vælg alle emner";
+    $("start-knap").disabled = valgte.size === 0;
+    $("start-knap").textContent = valgte.size === 0 ? "Vælg mindst ét emne" : "Start quiz";
     tegnAntalSpoergsmaal();
   }
 
+  function vaelgAlle() {
+    const alle = valgte.size !== EMNER.length;
+    EMNER.forEach((emne) => (alle ? valgte.add(emne) : valgte.delete(emne)));
+    tegnEmner();
+  }
+
   function tegnAntalSpoergsmaal() {
-    const i_alt = valgtEmne.spoergsmaal.length;
-    const muligheder = [5, 10, 15, 20, 30].filter((n) => n < i_alt).concat(i_alt);
-    const foer = Number($("antal-spm").value) || 10;
+    const i_alt = [...valgte].reduce((sum, e) => sum + e.spoergsmaal.length, 0);
+    const muligheder = [5, 10, 15, 20, 30, 50].filter((n) => n < i_alt);
+    if (i_alt) muligheder.push(i_alt);
+    const foer = Number($("antal-spm").value);
+    if (foer) oensketAntal = foer;
     $("antal-spm").replaceChildren(...muligheder.map((n) => {
       const o = element("option", n === i_alt ? `Alle (${n})` : String(n));
       o.value = n;
       return o;
     }));
-    $("antal-spm").value = muligheder.includes(foer) ? foer : i_alt;
+    if (i_alt) $("antal-spm").value = muligheder.includes(oensketAntal) ? oensketAntal : i_alt;
+  }
+
+  // Trækker lige mange spørgsmål fra hvert valgt emne (så vidt det går op)
+  function traekSpoergsmaal(antal) {
+    const bunker = bland([...valgte]).map((emne) =>
+      bland(emne.spoergsmaal).map((q) => ({ ...q, emne: emne.titel })));
+    const valg = [];
+    while (valg.length < antal && bunker.some((b) => b.length)) {
+      for (const bunke of bunker) {
+        if (bunke.length && valg.length < antal) valg.push(bunke.pop());
+      }
+    }
+    return bland(valg);
   }
 
   function tegnHoldnavne() {
@@ -78,6 +111,7 @@
   // ---------- Spillet ----------
 
   function start() {
+    if (!valgte.size) return;
     const antalHold = Number($("antal-hold").value);
     const navne = antalHold === 1
       ? ["Dig"]
@@ -89,7 +123,7 @@
 
     spil = {
       hold: navne.map((navn) => ({ navn, point: 0, rigtige: 0, stime: 0 })),
-      spoergsmaal: bland(valgtEmne.spoergsmaal).slice(0, antal),
+      spoergsmaal: traekSpoergsmaal(antal),
       tid: Number($("tid").value),
       nr: 0,
       historik: []
@@ -108,6 +142,7 @@
     $("nummer").textContent = `Spørgsmål ${spil.nr + 1} af ${spil.spoergsmaal.length}`;
     $("tur").textContent = spil.hold.length > 1 ? `Tur: ${hold.navn}` : `${hold.point} point`;
     $("spoergsmaal").textContent = q.spm;
+    $("emnenavn").textContent = q.emne;
     $("feedback").replaceChildren();
     $("naeste").hidden = true;
 
@@ -157,10 +192,15 @@
     const korrekt = valg !== null && spil.muligheder[valg] === rigtigt;
 
     let point = 0;
+    let fart = 0;
     if (korrekt) {
-      // 500-1000 point efter hvor hurtigt der svares, plus bonus for flere rigtige i træk
-      const andel = spil.tid ? restTid() / spil.tid : 1;
-      point = Math.round(500 + 500 * andel) + Math.min(hold.stime, 5) * 100;
+      // 500 point for rigtigt svar, op til 1000 i fartbonus, plus bonus for flere rigtige i træk.
+      // Uden tidsgrænse aftager fartbonussen over 20 sekunder.
+      const andel = spil.tid
+        ? restTid() / spil.tid
+        : Math.max(0, 1 - (Date.now() - spil.startet) / 20000);
+      fart = Math.round(1000 * andel);
+      point = 500 + fart + Math.min(hold.stime, 5) * 100;
       hold.point += point;
       hold.rigtige++;
       hold.stime++;
@@ -177,7 +217,7 @@
       if (i === valg) knap.classList.add("valgt");
     });
 
-    const overskrift = korrekt ? `Rigtigt! +${point} point`
+    const overskrift = korrekt ? `Rigtigt! +${point} point (fartbonus ${fart})`
       : valg === null ? "Tiden er gået!" : "Forkert!";
     $("feedback").replaceChildren(
       element("strong", overskrift),
@@ -235,6 +275,7 @@
 
   $("antal-hold").addEventListener("change", tegnHoldnavne);
   $("start-knap").addEventListener("click", start);
+  $("alle-emner").addEventListener("click", vaelgAlle);
   $("naeste").addEventListener("click", naeste);
   $("igen").addEventListener("click", start);
   $("forside").addEventListener("click", tilForsiden);

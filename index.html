@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Quizkamp</title>
-  <meta name="claude:search" content="Quizside på dansk, hvor man vælger et emne og svarer på spørgsmål med fire svarmuligheder, alene eller i hold på skift. Kahoot-agtig stil med farvede svarknapper, nedtælling og point. Første emne er nordisk mytologi.">
+  <meta name="claude:search" content="Quizside på dansk, hvor man vælger et emne og svarer på spørgsmål med fire svarmuligheder, alene eller i hold på skift. Kahoot-agtig stil med farvede svarknapper, nedtælling og point. Flere emner kan blandes, fx nordisk mytologi, fodbold, musik og mad.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,8 +14,9 @@
 
   <main>
     <section id="start">
-      <h2>Vælg et emne</h2>
-      <div id="emner" class="emner" role="radiogroup" aria-label="Emner"></div>
+      <h2>Vælg et eller flere emner</h2>
+      <div id="emner" class="emner" role="group" aria-label="Emner"></div>
+      <div class="knapper"><button id="alle-emner" class="sekundaer" type="button"></button></div>
 
       <div class="indstillinger">
         <label>Spillere eller hold
@@ -49,6 +50,7 @@
         <span id="ur" role="timer"></span>
       </div>
       <div class="tidslinje" aria-hidden="true"><div id="tidsbjaelke"></div></div>
+      <p id="emnenavn" class="emnenavn"></p>
       <h2 id="spoergsmaal" tabindex="-1"></h2>
       <div id="svar" class="svar"></div>
       <div id="feedback" class="feedback" aria-live="polite"></div>
@@ -72,6 +74,12 @@
 
   <!-- Emner: tilføj en linje pr. nyt emne -->
   <script src="emner/nordisk-mytologi.js"></script>
+  <script src="emner/fodbold.js"></script>
+  <script src="emner/hunger-games.js"></script>
+  <script src="emner/hc-andersen.js"></script>
+  <script src="emner/musik.js"></script>
+  <script src="emner/mad.js"></script>
+  <script src="emner/sport.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

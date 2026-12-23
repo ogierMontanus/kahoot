@@ -1,6 +1,6 @@
 # Quizkamp
 
-En quizhjemmeside på dansk i Kahoot-stil. Vælg et emne, og spil alene eller 2-4 hold på skift ved samme skærm.
+En quizhjemmeside på dansk i Kahoot-stil. Vælg et eller flere emner, og spil alene eller 2-4 hold på skift ved samme skærm.
 
 ## Kør siden
 
@@ -11,8 +11,9 @@ Siden kan også lægges online som den er, fx med GitHub Pages (Settings → Pag
 ## Sådan spilles der
 
 - Svar med musen, fingeren eller tasterne 1-4.
-- Et rigtigt svar giver 500-1000 point efter hvor hurtigt der svares, plus 100 point for hvert rigtigt svar i træk (højst 500).
-- Uden tidsgrænse giver et rigtigt svar 1000 point plus bonus.
+- Et rigtigt svar giver 500 point plus op til 1000 i fartbonus, plus 100 point for hvert rigtigt svar i træk (højst 500).
+- Uden tidsgrænse aftager fartbonussen over 20 sekunder.
+- Vælges flere emner, trækkes der så vidt muligt lige mange spørgsmål fra hvert.
 - Med flere hold får alle hold lige mange spørgsmål.
 
 ## Emner
@@ -20,6 +21,12 @@ Siden kan også lægges online som den er, fx med GitHub Pages (Settings → Pag
 | Emne | Fil |
 |---|---|
 | Nordisk mytologi | `emner/nordisk-mytologi.js` |
+| Fodboldfakta | `emner/fodbold.js` |
+| The Hunger Games | `emner/hunger-games.js` |
+| H.C. Andersen | `emner/hc-andersen.js` |
+| Musikbegreber | `emner/musik.js` |
+| Mad | `emner/mad.js` |
+| Sport | `emner/sport.js` |
 
 Tilføj et nyt emne:
 
