@@ -6,6 +6,8 @@
   const $ = (id) => document.getElementById(id);
 
   const valgte = new Set(EMNER.slice(0, 1));
+  const NOEGLE = "quizkamp-stillede";
+  const stillede = hentStillede();   // spørgsmål, der allerede er vist i denne browser
   let oensketAntal = 10;
   let spil = null;   // den igangværende quiz
   let ur = null;     // interval til nedtællingen
@@ -31,6 +33,30 @@
     window.scrollTo(0, 0);
   }
 
+  // ---------- Husk stillede spørgsmål ----------
+
+  function hentStillede() {
+    try {
+      const gemt = JSON.parse(localStorage.getItem(NOEGLE));
+      return new Set(Array.isArray(gemt) ? gemt : []);
+    } catch {
+      return new Set();   // lageret er blokeret eller ødelagt: husk kun så længe siden er åben
+    }
+  }
+
+  function gemStillede() {
+    try { localStorage.setItem(NOEGLE, JSON.stringify([...stillede])); } catch { /* se ovenfor */ }
+  }
+
+  const noegle = (emne, q) => `${emne.id}|${q.spm}`;
+  const nyeI = (emne) => emne.spoergsmaal.filter((q) => !stillede.has(noegle(emne, q))).length;
+
+  function glem() {
+    stillede.clear();
+    gemStillede();
+    tegnEmner();
+  }
+
   // ---------- Forside ----------
 
   function tegnEmner() {
@@ -41,7 +67,7 @@
       knap.setAttribute("aria-checked", String(valgte.has(emne)));
       knap.append(
         element("strong", emne.titel),
-        element("span", `${emne.beskrivelse} · ${emne.spoergsmaal.length} spørgsmål`)
+        element("span", `${emne.beskrivelse} · ${nyeI(emne)} nye af ${emne.spoergsmaal.length} spørgsmål`)
       );
       knap.addEventListener("click", () => {
         if (!valgte.delete(emne)) valgte.add(emne);
@@ -68,7 +94,7 @@
 
   function tegnAntalSpoergsmaal() {
     const i_alt = [...valgte].reduce((sum, e) => sum + e.spoergsmaal.length, 0);
-    const muligheder = [5, 10, 15, 20, 30, 50].filter((n) => n < i_alt);
+    const muligheder = [5, 10, 15, 20, 30, 50, 100].filter((n) => n < i_alt);
     if (i_alt) muligheder.push(i_alt);
     const foer = Number($("antal-spm").value);
     if (foer) oensketAntal = foer;
@@ -80,15 +106,29 @@
     if (i_alt) $("antal-spm").value = muligheder.includes(oensketAntal) ? oensketAntal : i_alt;
   }
 
-  // Trækker lige mange spørgsmål fra hvert valgt emne (så vidt det går op)
+  // Trækker lige mange spørgsmål fra hvert valgt emne (så vidt det går op).
+  // Stillede spørgsmål kommer først igen, når de valgte emner ikke har flere nye.
   function traekSpoergsmaal(antal) {
-    const bunker = bland([...valgte]).map((emne) =>
-      bland(emne.spoergsmaal).map((q) => ({ ...q, emne: emne.titel })));
+    const emner = bland([...valgte]);
     const valg = [];
-    while (valg.length < antal && bunker.some((b) => b.length)) {
-      for (const bunke of bunker) {
-        if (bunke.length && valg.length < antal) valg.push(bunke.pop());
+    const bunke = (emne, filter) => bland(emne.spoergsmaal.filter(filter))
+      .map((q) => ({ ...q, emne: emne.titel, noegle: noegle(emne, q) }));
+    const fordel = (bunker) => {
+      while (valg.length < antal && bunker.some((b) => b.length)) {
+        for (const b of bunker) {
+          if (b.length && valg.length < antal) valg.push(b.pop());
+        }
       }
+    };
+
+    fordel(emner.map((e) => bunke(e, (q) => !stillede.has(noegle(e, q)))));
+
+    if (valg.length < antal) {
+      // De nye slap op: glem de valgte emners historik og fyld op forfra
+      const trukket = new Set(valg.map((q) => q.noegle));
+      emner.forEach((e) => e.spoergsmaal.forEach((q) => stillede.delete(noegle(e, q))));
+      gemStillede();
+      fordel(emner.map((e) => bunke(e, (q) => !trukket.has(noegle(e, q)))));
     }
     return bland(valg);
   }
@@ -138,6 +178,8 @@
     spil.muligheder = bland(q.svar);
     spil.besvaret = false;
     spil.startet = Date.now();
+    stillede.add(q.noegle);
+    gemStillede();
 
     $("nummer").textContent = `Spørgsmål ${spil.nr + 1} af ${spil.spoergsmaal.length}`;
     $("tur").textContent = spil.hold.length > 1 ? `Tur: ${hold.navn}` : `${hold.point} point`;
@@ -268,6 +310,7 @@
   function tilForsiden() {
     clearInterval(ur);
     spil = null;
+    tegnEmner();
     vis("start");
   }
 
@@ -276,6 +319,7 @@
   $("antal-hold").addEventListener("change", tegnHoldnavne);
   $("start-knap").addEventListener("click", start);
   $("alle-emner").addEventListener("click", vaelgAlle);
+  $("glem").addEventListener("click", glem);
   $("naeste").addEventListener("click", naeste);
   $("igen").addEventListener("click", start);
   $("forside").addEventListener("click", tilForsiden);

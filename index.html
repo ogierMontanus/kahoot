@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Quizkamp</title>
-  <meta name="claude:search" content="Quizside på dansk, hvor man vælger et emne og svarer på spørgsmål med fire svarmuligheder, alene eller i hold på skift. Kahoot-agtig stil med farvede svarknapper, nedtælling og point. Flere emner kan blandes, fx nordisk mytologi, fodbold, musik og mad.">
+  <meta name="claude:search" content="Quizside på dansk, hvor man vælger et emne og svarer på spørgsmål med fire svarmuligheder, alene eller i hold på skift. Kahoot-agtig stil med farvede svarknapper, nedtælling og point. Flere emner kan blandes, fx nordisk mytologi, fodbold, musik, mad, julekalendere og bilmærker. Siden husker stillede spørgsmål.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,7 +16,8 @@
     <section id="start">
       <h2>Vælg et eller flere emner</h2>
       <div id="emner" class="emner" role="group" aria-label="Emner"></div>
-      <div class="knapper"><button id="alle-emner" class="sekundaer" type="button"></button></div>
+      <div class="knapper"><button id="alle-emner" class="sekundaer" type="button"></button>
+        <button id="glem" class="sekundaer" type="button">Glem stillede spørgsmål</button></div>
 
       <div class="indstillinger">
         <label>Spillere eller hold
@@ -80,6 +81,8 @@
   <script src="emner/musik.js"></script>
   <script src="emner/mad.js"></script>
   <script src="emner/sport.js"></script>
+  <script src="emner/julekalender.js"></script>
+  <script src="emner/bilmaerker.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

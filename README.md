@@ -13,6 +13,7 @@ Siden kan også lægges online som den er, fx med GitHub Pages (Settings → Pag
 - Svar med musen, fingeren eller tasterne 1-4.
 - Et rigtigt svar giver 500 point plus op til 1000 i fartbonus, plus 100 point for hvert rigtigt svar i træk (højst 500).
 - Uden tidsgrænse aftager fartbonussen over 20 sekunder.
+- Siden husker (i browserens lokale lager), hvilke spørgsmål der er stillet, og springer dem over, indtil de valgte emner ikke har flere nye. Knappen »Glem stillede spørgsmål« nulstiller.
 - Vælges flere emner, trækkes der så vidt muligt lige mange spørgsmål fra hvert.
 - Med flere hold får alle hold lige mange spørgsmål.
 
@@ -27,6 +28,8 @@ Siden kan også lægges online som den er, fx med GitHub Pages (Settings → Pag
 | Musikbegreber | `emner/musik.js` |
 | Mad | `emner/mad.js` |
 | Sport | `emner/sport.js` |
+| Julekalendere 2020-2026 | `emner/julekalender.js` |
+| Bilmærker | `emner/bilmaerker.js` |
 
 Tilføj et nyt emne:
 
