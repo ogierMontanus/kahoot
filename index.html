@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quizkamp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Quizkamp</h1>
+  </header>
+
+  <main>
+    <section id="start">
+      <h2>Vælg et emne</h2>
+      <div id="emner" class="emner" role="radiogroup" aria-label="Emner"></div>
+
+      <div class="indstillinger">
+        <label>Spillere eller hold
+          <select id="antal-hold">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </label>
+        <label>Antal spørgsmål
+          <select id="antal-spm"></select>
+        </label>
+        <label>Tid pr. spørgsmål
+          <select id="tid">
+            <option value="10">10 sekunder</option>
+            <option value="20" selected>20 sekunder</option>
+            <option value="30">30 sekunder</option>
+            <option value="0">Ingen tidsgrænse</option>
+          </select>
+        </label>
+      </div>
+      <div id="holdnavne" class="holdnavne"></div>
+      <button id="start-knap" class="primaer">Start quiz</button>
+    </section>
+
+    <section id="spil" hidden>
+      <div class="status">
+        <span id="nummer"></span>
+        <span id="tur"></span>
+        <span id="ur" role="timer"></span>
+      </div>
+      <div class="tidslinje" aria-hidden="true"><div id="tidsbjaelke"></div></div>
+      <h2 id="spoergsmaal" tabindex="-1"></h2>
+      <div id="svar" class="svar"></div>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+      <div class="knapper">
+        <button id="naeste" class="primaer" hidden>Næste</button>
+        <button id="afbryd" class="sekundaer">Afslut quiz</button>
+      </div>
+    </section>
+
+    <section id="slut" hidden>
+      <h2 id="slut-titel" tabindex="-1">Resultat</h2>
+      <ol id="stilling" class="stilling"></ol>
+      <div class="knapper">
+        <button id="igen" class="primaer">Spil igen</button>
+        <button id="forside" class="sekundaer">Vælg nyt emne</button>
+      </div>
+      <h3>Gennemgang</h3>
+      <ol id="gennemgang" class="gennemgang"></ol>
+    </section>
+  </main>
+
+  <!-- Emner: tilføj en linje pr. nyt emne -->
+  <script src="emner/nordisk-mytologi.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
