@@ -100,3 +100,180 @@ Det rigtige svar er markeret med **fed**.
 28. Hvilket lands flag viser en riffel?<br>Zimbabwe · Angola · Kenya · **Mozambique**
 29. Hvilket lands flag viser øen selv over to olivengrene?<br>**Cypern** · Island · Grækenland · Malta
 30. Hvilket lands flag har hverken rød, hvid eller blå?<br>Thailand · Chile · **Jamaica** · Cuba
+
+# Nye puljer
+
+## Dyr
+
+1. Hvilket dyr er verdens største?<br>Hvalhajen · Afrikansk elefant · Kaskelothvalen · **Blåhvalen**
+2. Hvilket landdyr er det hurtigste?<br>Væddeløbshesten · Løven · **Geparden** · Gazellen
+3. Hvilket dyr er det højeste?<br>Elefanten · Kamelen · Elgen · **Giraffen**
+4. Hvilket pattedyr kan flyve aktivt?<br>Næbdyret · Flyveegernet · **Flagermusen** · Dovendyret
+5. Hvor mange hjerter har en blæksprutte?<br>Et · To · **Tre** · Otte
+6. Hvor mange ben har en edderkop?<br>6 · 10 · 12 · **8**
+7. Hvilket pattedyr lægger æg?<br>Odderen · Bæveren · Kænguruen · **Næbdyret**
+8. Hvad hedder en kænguruunge på engelsk?<br>Calf · **Joey** · Cub · Foal
+9. Hvilken fugl kan flyve baglæns?<br>**Kolibrien** · Uglen · Falken · Svalen
+10. Hvilken fugl er den største nulevende?<br>Kondoren · Emuen · **Strudsen** · Albatrossen
+11. Hvad spiser en koala mest?<br>Insekter · Bambus · **Eukalyptusblade** · Bananer
+12. Hvad spiser en stor panda mest?<br>Eukalyptus · Fisk · Frugt · **Bambus**
+13. Hvor lever pingviner i naturen mest?<br>I Arktis · I Sahara · I Sibirien · **På den sydlige halvkugle**
+14. Hvad forvandles en haletudse til?<br>En salamander · **En frø** · En fisk · En slange
+15. Hvad hedder en hest, der er under et år?<br>Kid · **Føl** · Lam · Kalv
+16. Hvad kaldes en hungris?<br>**So** · Galt · Ko · Orne
+17. Hvad kaldes en gruppe ulve?<br>En sværm · En flok sild · En stime · **Et kobbel**
+18. Hvilket dyr er Danmarks største vildtlevende landpattedyr?<br>Grævlingen · Ræven · **Krondyret** · Rådyret
+19. Hvilken fugl er Danmarks nationalfugl?<br>Storken · Havørnen · **Knopsvanen** · Lærken
+20. Hvilket dyr skifter farve og har en meget lang tunge?<br>Gekkoen · **Kamæleonen** · Skildpadden · Leguanen
+21. Hvilken hajart er den største?<br>Den hvide haj · Hammerhajen · Tigerhajen · **Hvalhajen**
+22. Hvor mange maver (maverum) har en ko?<br>To · **Fire** · En · Tre
+23. Hvilket dyr sover ofte hængende i træer med hovedet nedad i timevis?<br>**Dovendyret** · Aben · Koalaen · Pandaen
+24. Hvilken farve har en isbjørns hud?<br>Hvid · Lyserød · Grå · **Sort**
+25. Hvem bærer ungerne hos søheste?<br>Ingen · **Hannen** · Begge · Hunnen
+26. Hvilket dyr bygger dæmninger?<br>Pindsvinet · Odderen · Muldvarpen · **Bæveren**
+27. Hvilket insekt laver honning?<br>**Honningbien** · Hvepsen · Gedehamsen · Myren
+28. Hvad hedder dyret, der kan rulle sig sammen og har pigge?<br>**Pindsvinet** · Flagermusen · Muldvarpen · Bæltedyret
+29. Hvilket af disse dyr er en fisk?<br>Spækhuggeren · **Hajen** · Sælen · Delfinen
+30. Hvilket dyr har den længste drægtighedstid af disse?<br>Mennesket · **Elefanten** · Koen · Hesten
+
+## Tyske delstater
+
+1. Hvad er hovedstaden i Baden-Württemberg?<br>Lübeck · **Stuttgart** · Rostock · Leipzig
+2. Hvad er hovedstaden i Bayern?<br>Düsseldorf · **München** · Mainz · Lübeck
+3. Hvad er hovedstaden i Brandenburg?<br>Nürnberg · **Potsdam** · Lübeck · Düsseldorf
+4. Hvad er hovedstaden i Hessen?<br>Schwerin · Leipzig · **Wiesbaden** · Magdeburg
+5. Hvad er hovedstaden i Mecklenburg-Vorpommern?<br>Potsdam · Hannover · München · **Schwerin**
+6. Hvad er hovedstaden i Niedersachsen?<br>**Hannover** · Düsseldorf · Leipzig · Köln
+7. Hvad er hovedstaden i Nordrhein-Westfalen?<br>**Düsseldorf** · Potsdam · Stuttgart · Lübeck
+8. Hvad er hovedstaden i Rheinland-Pfalz?<br>München · **Mainz** · Düsseldorf · Rostock
+9. Hvad er hovedstaden i Saarland?<br>Mainz · Stuttgart · Leipzig · **Saarbrücken**
+10. Hvad er hovedstaden i Sachsen?<br>Kiel · **Dresden** · Leipzig · Düsseldorf
+11. Hvad er hovedstaden i Sachsen-Anhalt?<br>Lübeck · Dresden · **Magdeburg** · Mainz
+12. Hvad er hovedstaden i Slesvig-Holsten?<br>Stuttgart · Nürnberg · Potsdam · **Kiel**
+13. Hvad er hovedstaden i Thüringen?<br>Saarbrücken · **Erfurt** · Leipzig · Frankfurt
+14. Hvor mange delstater har Tyskland?<br>12 · 14 · 18 · **16**
+15. Hvilken delstat grænser op til Danmark?<br>Mecklenburg-Vorpommern · **Slesvig-Holsten** · Niedersachsen · Hamburg
+16. Hvilken delstat er den største i areal?<br>Baden-Württemberg · Brandenburg · Niedersachsen · **Bayern**
+17. Hvilken delstat har flest indbyggere?<br>Berlin · **Nordrhein-Westfalen** · Bayern · Hessen
+18. Hvilken delstat er den mindste i areal?<br>Saarland · Hamburg · Berlin · **Bremen**
+19. Hvilken delstat ligger Frankfurt am Main i?<br>**Hessen** · Bayern · Thüringen · Rheinland-Pfalz
+20. Hvilken delstat ligger Köln i?<br>Hessen · Niedersachsen · Saarland · **Nordrhein-Westfalen**
+21. Hvilken delstat ligger Leipzig i?<br>Thüringen · Sachsen-Anhalt · **Sachsen** · Brandenburg
+22. I hvilken delstat ligger Schwarzwald?<br>Bayern · Saarland · **Baden-Württemberg** · Hessen
+23. I hvilken delstat holdes Oktoberfest i München?<br>Berlin · Hessen · Sachsen · **Bayern**
+24. Hvilken delstat omgiver Berlin?<br>Sachsen · Niedersachsen · Thüringen · **Brandenburg**
+25. Hvilken delstat ligger øen Rügen i?<br>Hamburg · **Mecklenburg-Vorpommern** · Slesvig-Holsten · Niedersachsen
+26. Hvilken af disse er en bystat?<br>Dresden · München · **Hamburg** · Hannover
+27. I hvilken delstat ligger Volkswagens hovedsæde i Wolfsburg?<br>Hessen · Nordrhein-Westfalen · Bayern · **Niedersachsen**
+28. Hvilken delstat grænser op til både Frankrig og Luxembourg og har Saarbrücken?<br>Bayern · **Saarland** · Hessen · Thüringen
+29. Hvilken delstat ligger eventyrslottet Neuschwanstein i?<br>Baden-Württemberg · Sachsen · Rheinland-Pfalz · **Bayern**
+30. I hvilken delstat ligger byen Weimar?<br>Brandenburg · Sachsen-Anhalt · Sachsen · **Thüringen**
+
+## Bagedysten
+
+1. Hvilken tv-station sender Den store bagedyst?<br>**DR** · TV3 · TV 2 · Kanal 5
+2. Hvilket år havde Den store bagedyst premiere?<br>2015 · **2012** · 2008 · 2018
+3. Hvad hedder det britiske program, som Bagedysten bygger på?<br>Cake Boss · Hell's Kitchen · MasterChef · **The Great British Bake Off**
+4. Hvor foregår bagningen?<br>I et tv-studie · På et slot uden køkken · **I et stort telt** · I et bageri i byen
+5. Hvem var dommer sammen med Jan Friis-Mikkelsen i første sæson?<br>Trine Hahnemann · Claus Meyer · Camilla Plum · **Mette Blomsterberg**
+6. Hvem var værter i den første sæson?<br>Sara Bro og Huxi Bach · Mads Steffensen og Signe Molde · **Peter Ingemann og Neel Rønholt** · Sofie Linde og Joakim Ingversen
+7. Hvilken konditor er kendt som dommer i Bagedysten i de senere sæsoner?<br>Bo Bech · James Price · **Markus Grigo** · Brian Mark Hansen
+8. Hvad hedder udgaven for børn?<br>**Den store juniorbagedyst** · Mini-MasterChef · Bagebørnene · Børnebagedysten
+9. Hvad står deltagerne typisk med, når de får en hemmelig teknisk udfordring?<br>Fri leg uden råvarer · En færdig kage · **En knap opskrift** · En madkasse fra dommerne
+10. Hvad sker der normalt for en deltager hver uge?<br>**En bager ryger ud** · To nye kommer til · Alle går videre · Seerne stemmer
+11. Hvad må dommerne typisk ikke vide, når de bedømmer den tekniske udfordring?<br>**Hvem der har bagt hvad** · Antallet af kager · Hvilken dag det er · Opskriften
+
+## Kager
+
+1. Hvilken kage har et lag af kokos og brun farin øverst?<br>Gulerodskage · Citronmåne · **Drømmekage** · Sandkage
+2. Hvad er hovedingrediensen i marcipan ud over sukker?<br>**Mandler** · Valnødder · Kokos · Hasselnødder
+3. Hvad piskes æggehvider og sukker til?<br>Ganache · Karamel · **Marengs** · Mayonnaise
+4. Hvad er ganache lavet af?<br>Æg og sukker · **Chokolade og fløde** · Smør og mel · Mælk og gær
+5. Hvad hedder wienerbrød på engelsk?<br>Viking cake · Nordic bun · Vienna bread · **Danish pastry**
+6. Hvilken kage er kendt fra Sønderjylland?<br>Tiramisu · Pavlova · Schwarzwaldkage · **Brødtorte**
+7. Hvad hedder den høje kage af marcipanringe til bryllup og nytår?<br>Napoleonshat · Lagkage · **Kransekage** · Træstamme
+8. Hvad er der typisk under marcipanen i en Sarah Bernhardt?<br>**Chokoladecreme på makron** · Æblemos · Flødeskum · Rabarber
+9. Hvilket land kommer tiramisu fra?<br>**Italien** · Frankrig · Østrig · Spanien
+10. Hvilken ost indgår i tiramisu?<br>Feta · Cheddar · **Mascarpone** · Brie
+11. Hvilken by er Sachertorte fra?<br>Berlin · **Wien** · Budapest · Zürich
+12. Hvad hedder den tyske kage med kirsebær og chokolade?<br>**Schwarzwaldtorte** · Stollen · Strudel · Baumkuchen
+13. Hvilken kage er opkaldt efter en russisk ballerina?<br>Battenberg · **Pavlova** · Madeleine · Victoria
+14. Hvad hedder den franske kage af vandbakkelser i et tårn?<br>**Croquembouche** · Opera · Clafoutis · Éclair
+15. Hvad giver en gær- eller bagepulverdej luft?<br>Brint · Helium · **Kuldioxid** · Ilt
+16. Hvad hedder dejen til vandbakkelser?<br>Hævedej · Butterdej · **Choux** · Mørdej
+17. Hvilken grøntsag er i en carrot cake?<br>Rødbede · Pastinak · Squash · **Gulerod**
+18. Hvad er en brownie typisk smagt til med?<br>Citron · Kanel · **Chokolade** · Lakrids
+19. Hvilket krydderi er det vigtigste i en kanelsnegl?<br>**Kanel** · Ingefær · Nellike · Kardemomme
+20. Hvad hedder den klassiske franske æbletærte, der bages på hovedet?<br>Financier · **Tarte Tatin** · Mille-feuille · Quiche
+21. Hvad er en mille-feuille lavet af?<br>Rugbrød · **Butterdej og creme** · Marengs alene · Gærdej
+22. Hvad kaldes en kage med lag og flødeskum, som ofte serveres til fødselsdage?<br>Sandkage · Småkage · **Lagkage** · Roulade
+23. Hvilken form har en roulade?<br>Pyramide · **Rullet** · Kugle · Ring
+24. Hvad bruges til at lave en klassisk cheesecake?<br>Skæreost · **Flødeost** · Yoghurtdrik · Gedeost
+25. Hvilken julebag er brune og tynde med mandler?<br>Pebernødder · Klejner · Vaniljekranse · **Brunkager**
+26. Hvilken julekage koges i fedt?<br>**Klejner** · Jødekager · Finskbrød · Brunkager
+
+## Chips
+
+1. Klassiske chips er tynde skiver af hvad?<br>Hvede · **Kartofler** · Ris · Majs
+2. Hvilket chipsmærke er dansk?<br>**KiMs** · Lay's · Pringles · Walkers
+3. Hvilken landsdel laves KiMs-chips i?<br>Lolland · **Fyn** · Bornholm · Vendsyssel
+4. Hvad hedder chipsene, der sælges i et rør?<br>Doritos · Ruffles · Cheetos · **Pringles**
+5. Hvad laves Pringles bl.a. af?<br>Majsmel alene · Ris alene · **Tørrede kartoffelflager** · Hele kartoffelskiver
+6. Hvad er tortillachips lavet af?<br>Linser · Ris · Kartofler · **Majs**
+7. Hvilket mærke er kendt for trekantede majschips?<br>Pringles · **Doritos** · Walkers · KiMs Franske
+8. Hvad hedder chips på britisk engelsk?<br>Chips · **Crisps** · Snaps · Fries
+9. Hvad hedder Lay's i Storbritannien?<br>Golden Wonder · Kettle · Tayto · **Walkers**
+10. Hvilken by forbindes med legenden om chipsens opfindelse i 1853?<br>**Saratoga Springs** · Boston · Chicago · London
+11. Hvem får ofte æren i legenden om de første chips?<br>Henry Heinz · John Kellogg · Frank Mars · **George Crum**
+12. Hvilket irsk mærke er kendt for tidligt at sælge cheese & onion-chips?<br>KiMs · Lay's · **Tayto** · Estrella
+13. Hvilket chipsmærke er oprindeligt svensk?<br>KiMs · **Estrella** · Tayto · Pringles
+14. Hvilken smag kombinerer mejeriprodukt og løg?<br>Paprika · Salt & vinegar · **Sour cream & onion** · Barbecue
+15. Hvilken smag er klassisk i Storbritannien med en syrlig tone?<br>Paprika · **Salt & vinegar** · Ost · Sweet chili
+16. Hvilket krydderi giver paprikachips deres røde farve?<br>**Paprika** · Gurkemeje · Kanel · Safran
+17. Hvad tilberedes traditionelle chips i?<br>**Olie** · Damp · Mælk · Vand
+18. Hvad hedder snacken lavet af stegte bananskiver?<br>**Bananchips** · Nachos · Grissini · Popcorn
+19. Hvad hedder retten med tortillachips og smeltet ost?<br>Burrito · **Nachos** · Quesadilla · Tacos
+20. Hvad kaldes dyppelsen af avocado til chips?<br>**Guacamole** · Salsa verde · Tzatziki · Hummus
+
+## Kendte Bob'er
+
+1. Hvor bor Svampebob Firkant?<br>I en musling · **I en ananas** · I en båd · I et tårn
+2. Hvad hedder Svampebobs bedste ven?<br>Blækward · Sandy · Krabbe · **Patrick**
+3. Hvad er Byggemand Bobs berømte spørgsmål?<br>Skal vi bygge? · Hvor er hammeren? · Er I klar? · **Kan vi klare det?**
+4. Hvad hedder Byggemand Bobs kollega med blond hår?<br>Sandy · **Wendy** · Penny · Molly
+5. Hvilket land kom Bob Marley fra?<br>Cuba · Bahamas · **Jamaica** · Barbados
+6. Hvilken musikgenre er Bob Marley mest kendt for?<br>Punk · Jazz · Country · **Reggae**
+7. Hvilken pris fik Bob Dylan i 2016?<br>**Nobelprisen i litteratur** · En Oscar for bedste film · Nobels fredspris · Pulitzerprisen for fotografi
+8. Hvad var Bob Dylans fødenavn?<br>**Robert Zimmerman** · Robert Smith · Robert Williams · Robert Jones
+9. Hvad er maleren Bob Ross kendt for?<br>**The Joy of Painting** · Grand Designs · Antiques Roadshow · Art Attack
+10. Hvem spiller Saul Goodman i Better Call Saul?<br>**Bob Odenkirk** · Bryan Cranston · Aaron Paul · Jonathan Banks
+11. Hvad hedder Simpsons-skurken, der vil have fat i Bart?<br>Barney · Bumblebee Bob · Snake · **Sideshow Bob**
+12. Hvem er Bob Cratchits arbejdsgiver i Et juleeventyr?<br>Fagin · Pickwick · Marley · **Scrooge**
+13. Hvem stod bag Live Aid sammen med Midge Ure?<br>Bob Dylan · Bono · Bob Hope · **Bob Geldof**
+14. Hvad hedder hr. Utrolig i De Utrolige?<br>Bob Odds · Bob Banner · **Bob Parr** · Bob Smith
+15. Hvad hedder den lille minion med en bamse i filmen Minions?<br>**Bob** · Dave · Kevin · Stuart
+16. Hvilken instruktør spiller Silent Bob?<br>**Kevin Smith** · Spike Lee · Wes Anderson · Quentin Tarantino
+17. I hvilken disciplin satte Bob Beamon verdensrekord i 1968?<br>100 meter · Stangspring · Højdespring · **Længdespring**
+18. Hvilken klub var Bob Paisley manager for?<br>Manchester United · **Liverpool** · Everton · Arsenal
+19. Hvilken journalist var med til at afsløre Watergate?<br>Bob Barker · Bob Costas · **Bob Woodward** · Bob Fosse
+20. Hvad er en bob også?<br>En hat fra Peru · **En frisure** · En dansk mønt · En slags violin
+21. Hvad hedder Bob Marleys band?<br>The Specials · **The Wailers** · The Band · The Heartbreakers
+22. Hvilken af disse sange er med Bob Marley?<br>Hotel California · **No Woman, No Cry** · Africa · Yellow Submarine
+23. Hvilken af disse sange har Bob Dylan skrevet?<br>**Blowin' in the Wind** · Bohemian Rhapsody · Yesterday · Imagine
+24. Hvad hedder Byggemand Bobs kat?<br>**Pilchard** · Garfield · Felix · Tom
+25. Hvem er chef på The Krusty Krab, hvor Svampebob arbejder?<br>Patrick · Blækward · **Hr. Krabbe** · Plankton
+26. Hvad hedder Svampebobs snegl?<br>Larry · Barry · Harry · **Gary**
+27. Hvilket job har Svampebob?<br>Frisør · **Grillkok** · Livredder · Postbud
+28. Hvilken by bor Svampebob i?<br>Havnsø · **Bikinibunden** · Atlantis · Koralkøbing
+29. Hvor stammer maleren Bob Ross fra?<br>England · **USA** · Canada · Australien
+30. Hvem var Bob Iger topchef for?<br>Apple · **Disney** · Sony · Netflix
+31. Hvad var komikeren Bob Hope kendt for at være vært ved mange gange?<br>Super Bowl · Eurovision · Nobelfesten · **Oscar-uddelingen**
+32. Hvem instruerede filmmusicalen Cabaret?<br>Bob Zemeckis · Bob Reiner · **Bob Fosse** · Rob Marshall
+33. Hvem instruerede Tilbage til fremtiden?<br>George Lucas · James Cameron · **Robert 'Bob' Zemeckis** · Steven Spielberg
+34. Hvem lagde stemme til Bob Parr i den engelske version af De Utrolige?<br>Tom Hanks · John Goodman · Billy Crystal · **Craig T. Nelson**
+35. Hvilken bob-sport er med til vinter-OL?<br>Bobski · Bobhop · **Bobslæde** · Bobskøjte
+36. Hvem har sunget 'Like a Rolling Stone' først?<br>Mick Jagger · Bob Seger · **Bob Dylan** · Bob Marley
+37. Hvad hedder Bob Segers band?<br>E Street Band · Crazy Horse · **The Silver Bullet Band** · The Wailers
+38. Hvem spiller Bob i filmen What About Bob?<br>Steve Martin · Dan Aykroyd · Robin Williams · **Bill Murray**
+39. Hvad hedder Byggemand Bobs gule gravemaskine på engelsk?<br>**Scoop** · Lofty · Dizzy · Muck
+40. Hvilken Bob var guitarist og sanger i Grateful Dead?<br>Bob Mould · Bob Geldof · Bob Segar · **Bob Weir**

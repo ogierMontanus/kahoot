@@ -1,0 +1,42 @@
+// Det FØRSTE svar er altid det rigtige; rækkefølgen blandes, når der spilles.
+window.EMNER = window.EMNER || [];
+window.EMNER.push({
+  id: "bagedysten",
+  titel: "Bagedysten",
+  beskrivelse: "Den store bagedyst på DR",
+  spoergsmaal: [
+    { spm: "Hvilken tv-station sender Den store bagedyst?",
+      svar: ["DR", "TV 2", "Kanal 5", "TV3"],
+      forklaring: "" },
+    { spm: "Hvilket år havde Den store bagedyst premiere?",
+      svar: ["2012", "2008", "2015", "2018"],
+      forklaring: "" },
+    { spm: "Hvad hedder det britiske program, som Bagedysten bygger på?",
+      svar: ["The Great British Bake Off", "MasterChef", "Cake Boss", "Hell's Kitchen"],
+      forklaring: "" },
+    { spm: "Hvor foregår bagningen?",
+      svar: ["I et stort telt", "I et tv-studie", "På et slot uden køkken", "I et bageri i byen"],
+      forklaring: "" },
+    { spm: "Hvem var dommer sammen med Jan Friis-Mikkelsen i første sæson?",
+      svar: ["Mette Blomsterberg", "Camilla Plum", "Claus Meyer", "Trine Hahnemann"],
+      forklaring: "" },
+    { spm: "Hvem var værter i den første sæson?",
+      svar: ["Peter Ingemann og Neel Rønholt", "Mads Steffensen og Signe Molde", "Sofie Linde og Joakim Ingversen", "Sara Bro og Huxi Bach"],
+      forklaring: "" },
+    { spm: "Hvilken konditor er kendt som dommer i Bagedysten i de senere sæsoner?",
+      svar: ["Markus Grigo", "Bo Bech", "Brian Mark Hansen", "James Price"],
+      forklaring: "" },
+    { spm: "Hvad hedder udgaven for børn?",
+      svar: ["Den store juniorbagedyst", "Børnebagedysten", "Mini-MasterChef", "Bagebørnene"],
+      forklaring: "" },
+    { spm: "Hvad står deltagerne typisk med, når de får en hemmelig teknisk udfordring?",
+      svar: ["En knap opskrift", "En færdig kage", "Fri leg uden råvarer", "En madkasse fra dommerne"],
+      forklaring: "" },
+    { spm: "Hvad sker der normalt for en deltager hver uge?",
+      svar: ["En bager ryger ud", "To nye kommer til", "Alle går videre", "Seerne stemmer"],
+      forklaring: "" },
+    { spm: "Hvad må dommerne typisk ikke vide, når de bedømmer den tekniske udfordring?",
+      svar: ["Hvem der har bagt hvad", "Opskriften", "Hvilken dag det er", "Antallet af kager"],
+      forklaring: "" }
+  ]
+});
