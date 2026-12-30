@@ -277,3 +277,29 @@ Det rigtige svar er markeret med **fed**.
 38. Hvem spiller Bob i filmen What About Bob?<br>Steve Martin · Dan Aykroyd · Robin Williams · **Bill Murray**
 39. Hvad hedder Byggemand Bobs gule gravemaskine på engelsk?<br>**Scoop** · Lofty · Dizzy · Muck
 40. Hvilken Bob var guitarist og sanger i Grateful Dead?<br>Bob Mould · Bob Geldof · Bob Segar · **Bob Weir**
+
+## Hunger Games: de to forhistorier
+
+31. Hvilket nummer Dødsspil foregår i The Ballad of Songbirds and Snakes?<br>**Det 10.** · Det 1. · Det 50. · Det 25.
+32. Hvilken rolle får den unge Coriolanus Snow i legene?<br>Fredsbevarer i arenaen · Tv-vært · Tribut · **Mentor**
+33. Hvad hedder den omrejsende musikergruppe, Lucy Gray hører til?<br>The Wailers · The Mockingbirds · The Seam · **The Covey**
+34. Hvad putter Lucy Gray ned i Mayfairs kjole ved høsten?<br>En rotte · **En slange** · En frø · En hveps
+35. Hvem er overspilmester og laver eksperimenter med muttere?<br>Effie Trinket · **Dr. Volumnia Gaul** · Præsident Coin · Wiress
+36. Hvem får æren for at have udtænkt Dødsspillet?<br>Sejanus Plinth · Seneca Crane · **Dekan Casca Highbottom** · Plutarch Heavensbee
+37. Hvad hedder Snows kusine?<br>Livia · **Tigris** · Portia · Clemensia
+38. Hvem er Snows klassekammerat, der er født i Distrikt 2?<br>Festus Creed · Reaper Ash · **Sejanus Plinth** · Billy Taupe
+39. Hvor bliver Snow sendt hen som fredsbevarer?<br>**Distrikt 12** · Distrikt 13 · Distrikt 8 · Distrikt 2
+40. Hvilken sang, som Katniss senere synger, skriver Lucy Gray?<br>The Meadow Song · Safe and Sound · **The Hanging Tree** · Rue's Lullaby
+41. Hvem spiller den unge Snow i filmen?<br>Joseph Zada · Sam Claflin · Josh Hutcherson · **Tom Blyth**
+42. Hvem spiller Lucy Gray Baird?<br>Mckenna Grace · Hunter Schafer · **Rachel Zegler** · Whitney Peak
+43. Hvem spiller Dr. Gaul?<br>Julianne Moore · Glenn Close · **Viola Davis** · Meryl Streep
+44. Hvor mange tributter er der i Sunrise on the Reaping?<br>12 · **48** · 36 · 24
+45. Hvor gammel er Haymitch, da han bliver sendt i arenaen?<br>18 · **16** · 12 · 14
+46. Hvad hedder Haymitchs kæreste?<br>Louella · **Lenore Dove** · Lucy Gray · Maysilee
+47. Hvad hedder Haymitchs lillebror?<br>Ampert · **Sid** · Rory · Wyatt
+48. Hvilken pige fra Distrikt 12 allierer sig med Haymitch og har en nål med en spottefugl i familien?<br>Clerk Carmine · **Maysilee Donner** · Louella McCoy · Madge Undersee
+49. Hvem er mentorer for tributterne fra Distrikt 12?<br>Finnick og Annie · Beetee og Johanna · **Mags og Wiress** · Effie og Cinna
+50. Hvad hedder Beetees søn, som er tribut?<br>**Ampert** · Sid · Wyatt · Titus
+51. Hvad vil Haymitch sabotere i arenaen?<br>Toget · Overflodshornet · **Vandtanken** · Kameraet på scenen
+52. Hvad lover Haymitch Lenore Dove?<br>At flytte til Distrikt 13 · **At forhindre endnu en solopgang på en høstdag** · Aldrig at synge igen · At dræbe Snow samme dag
+53. Hvem spiller Haymitch i filmen Sunrise on the Reaping?<br>Woody Harrelson · Austin Butler · Tom Blyth · **Joseph Zada**
